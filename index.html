@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Числова Гра jQuery</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container mt-4 text-center">
+        <h2 class="mb-3">Числова Гра (1 - <span id="max-n">25</span>)</h2>
+        
+        <div class="row justify-content-center mb-3">
+            <div class="col-md-4">
+                <div class="alert alert-info py-2">
+                    Залишилось часу: <strong id="timer">60</strong> сек.
+                </div>
+                <div class="alert alert-warning py-2">
+                    Шукай число: <strong id="next-num">1</strong>
+                </div>
+            </div>
+        </div>
+
+        <div id="game-board" class="d-flex flex-wrap mx-auto justify-content-center" style="max-width: 500px;"></div>
+
+        <div class="mt-4">
+            <button id="start-btn" class="btn btn-primary btn-lg">Почати гру</button>
+            <button id="reset-btn" class="btn btn-secondary btn-lg">Скинути</button>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

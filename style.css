@@ -1,0 +1,31 @@
+#game-board {
+    border: 2px solid #333;
+    padding: 10px;
+    background: #f8f9fa;
+    min-height: 470px;
+}
+
+.cell {
+    width: 80px;
+    height: 80px;
+    margin: 5px;
+    border: 1px solid #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    background: white;
+    border-radius: 8px;
+    transition: all 0.2s;
+}
+
+.cell:hover {
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    transform: scale(1.05);
+}
+
+.cell.active {
+    background-color: #dc3545 !important; /* Червоний колір Bootstrap */
+    color: white !important;
+    border-color: #b02a37;
+}
